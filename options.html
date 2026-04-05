@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>No Split View: Options</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand">
+        <img class="logo" src="icons/icon48.png" alt="" />
+        <div>
+          <div class="title">No Split View</div>
+          <div class="subtitle">Chrome Context Menu Control · <a class="brand-link" href="https://botcrawl.com" target="_blank" rel="noreferrer noopener">Botcrawl</a></div>
+        </div>
+      </div>
+      <div class="pill" id="statusPill">Loading...</div>
+    </header>
+
+    <section class="card">
+      <h2>Settings</h2>
+
+      <div class="row">
+        <div class="left">
+          <div class="label">Theme</div>
+          <div class="hint">System follows your Chrome or OS appearance. Existing users keep dark after updating until they choose a different mode.</div>
+        </div>
+        <select class="select" id="themeMode">
+          <option value="system">System</option>
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div class="left">
+          <div class="label">Enabled</div>
+          <div class="hint">When enabled, right-clicking links and images uses the clean menu that removes Split View.</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleEnabled" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="row">
+        <div class="left">
+          <div class="label">Aggressive mode</div>
+          <div class="hint">Also detects link-like elements used by some web apps, such as data-href and role=link patterns.</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleAggressive" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="row">
+        <div class="left">
+          <div class="label">Bypass tip</div>
+          <div class="hint"><b>Shift + Right-click</b> always shows Chrome’s native menu.</div>
+        </div>
+      </div>
+
+      <div class="note">
+        <b>Important:</b> Chrome does not allow extensions to remove built-in items from browser UI menus such as the tab strip or toolbar.
+        This extension targets link and image context menus inside web pages, which is where Split View is most often misclicked.
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row space">
+        <h2>Diagnostics</h2>
+        <button class="btn" id="btnClear">Clear</button>
+      </div>
+
+      <div class="diag">
+        <div class="diagHead">
+          <div>Recent events stored only on this device</div>
+          <div class="small" id="diagMeta"></div>
+        </div>
+        <pre class="log" id="logBox">Loading...</pre>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="small">
+        Privacy: No data collection. Settings and local diagnostics stay on your device.
+      </div>
+    </footer>
+  </main>
+
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Third Party Notices
+
+This extension includes a compact QR Code generator based on Nayuki's QR Code generator library.
+
+- Project: QR Code generator library
+- Author: Nayuki
+- License: MIT
+- Source: https://www.nayuki.io/page/qr-code-generator-library
